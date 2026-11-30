@@ -1,14 +1,14 @@
 # Ingest report
 
-Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
+Generated 2026-11-30T19:31:44.310Z by `npm run ingest`. Do not edit by hand.
 
-**1029 suits · 3418 releases** (2027 standard) · 766 with JAN · 738 with Bandai item code · 900 with materials
+**1029 suits · 3421 releases** (2027 standard) · 767 with JAN · 740 with Bandai item code · 902 with materials
 
 ## Coverage by station
 
 | Station | Suits | Releases |
 |---|---|---|
-| UC 0079 · One Year War | 165 | 845 |
+| UC 0079 · One Year War | 165 | 846 |
 | UC 0083 · Operation Stardust | 17 | 57 |
 | UC 0085 · Zeon-Victory Branch | 13 | 20 |
 | UC 0087 · Gryps Conflict | 43 | 180 |
@@ -27,7 +27,7 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | AC 195 · Operation Meteor | 16 | 92 |
 | AC 196 · True Operation Meteor | 25 | 100 |
 | AW 15 · 8th Space War | 12 | 40 |
-| AG 115 · UE Attack | 19 | 44 |
+| AG 115 · UE Attack | 20 | 45 |
 | AG 141 · Second Generation (Asemu) | 9 | 23 |
 | AG 164 · Third Generation (Kio) | 10 | 27 |
 | AD 2307 · Celestial Being Intervention | 43 | 146 |
@@ -40,19 +40,19 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | AD ?? · 8th Gunpla World Tournament | 75 | 126 |
 | AD ?? · 11th Gunpla World Tournament | 32 | 60 |
 | AD ?? · 1st Coalition of Volunteers Battle | 35 | 58 |
-| AD ?? · 2nd Coalition of Volunteers Battle | 42 | 64 |
-| PD 300 · Mars Independence Movement | 48 | 120 |
+| AD ?? · 2nd Coalition of Volunteers Battle | 42 | 65 |
+| PD 300 · Mars Independence Movement | 48 | 121 |
 | PD 325 · Gjallarhorn Civil War | 8 | 20 |
 | AS 109 · Attack on Fólkvangr | 4 | 8 |
 | AS 122 · Asticassia School War | 28 | 46 |
 | CC 2345 · Moonrace Return Plan | 2 | 8 |
-| SD · Knight, Musha & Command Legends | 15 | 37 |
+| SD · Knight, Musha & Command Legends | 14 | 36 |
 
 ## Sources
 
 | Source | Page | Revision | License | Tables | Kit rows | Resolved to a suit |
 |---|---|---|---|---|---|---|
-| gundam-wiki | [Master Grade](https://gundam.fandom.com/wiki/Master_Grade) | 706131 | CC BY-SA 3.0 | 84 | 775 | 746 |
+| gundam-wiki | [Master Grade](https://gundam.fandom.com/wiki/Master_Grade) | 709126 | CC BY-SA 3.0 | 84 | 776 | 747 |
 | gundam-wiki | [Real Grade](https://gundam.fandom.com/wiki/Real_Grade) | 706793 | CC BY-SA 3.0 | 36 | 212 | 198 |
 | gundam-wiki | [Perfect Grade](https://gundam.fandom.com/wiki/Perfect_Grade) | 704347 | CC BY-SA 3.0 | 9 | 73 | 72 |
 | gundam-wiki | [Entry Grade](https://gundam.fandom.com/wiki/Entry_Grade) | 701677 | CC BY-SA 3.0 | 10 | 51 | 50 |
@@ -61,7 +61,7 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | gundam-wiki | [Reborn-One Hundred](https://gundam.fandom.com/wiki/Reborn-One_Hundred) | 708766 | CC BY-SA 3.0 | 2 | 36 | 34 |
 | gundam-wiki | [Full Mechanics](https://gundam.fandom.com/wiki/Full_Mechanics) | 700563 | CC BY-SA 3.0 | 2 | 14 | 14 |
 | gundam-wiki | [Master Grade SD](https://gundam.fandom.com/wiki/Master_Grade_SD) | 707111 | CC BY-SA 3.0 | 2 | 12 | 12 |
-| gundam-wiki | [High Grade Universal Century](https://gundam.fandom.com/wiki/High_Grade_Universal_Century) | 708398 | CC BY-SA 3.0 | 19 | 209 | 198 |
+| gundam-wiki | [High Grade Universal Century](https://gundam.fandom.com/wiki/High_Grade_Universal_Century) | 709089 | CC BY-SA 3.0 | 19 | 209 | 198 |
 | gundam-wiki | [High Grade (1990)](https://gundam.fandom.com/wiki/High_Grade_(1990)) | 707554 | CC BY-SA 3.0 | 4 | 7 | 7 |
 | gundam-wiki | [High Grade-EX](https://gundam.fandom.com/wiki/High_Grade-EX) | 631547 | CC BY-SA 3.0 | 2 | 3 | 3 |
 | gundam-wiki | [High Grade After Colony](https://gundam.fandom.com/wiki/High_Grade_After_Colony) | 620084 | CC BY-SA 3.0 | 2 | 31 | 31 |
@@ -69,7 +69,7 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | gundam-wiki | [High Grade Fighting Action](https://gundam.fandom.com/wiki/High_Grade_Fighting_Action) | 657337 | CC BY-SA 3.0 | 3 | 14 | 14 |
 | gundam-wiki | [High Grade Gundam SEED](https://gundam.fandom.com/wiki/High_Grade_Gundam_SEED) | 696984 | CC BY-SA 3.0 | 8 | 92 | 90 |
 | gundam-wiki | [High Grade Gundam 00](https://gundam.fandom.com/wiki/High_Grade_Gundam_00) | 672733 | CC BY-SA 3.0 | 18 | 123 | 119 |
-| gundam-wiki | [High Grade Gundam AGE](https://gundam.fandom.com/wiki/High_Grade_Gundam_AGE) | 683463 | CC BY-SA 3.0 | 2 | 49 | 48 |
+| gundam-wiki | [High Grade Gundam AGE](https://gundam.fandom.com/wiki/High_Grade_Gundam_AGE) | 709125 | CC BY-SA 3.0 | 2 | 50 | 49 |
 | gundam-wiki | [High Grade IRON-BLOODED ORPHANS](https://gundam.fandom.com/wiki/High_Grade_IRON-BLOODED_ORPHANS) | 704337 | CC BY-SA 3.0 | 14 | 95 | 93 |
 | gundam-wiki | [High Grade the Witch from Mercury](https://gundam.fandom.com/wiki/High_Grade_the_Witch_from_Mercury) | 704345 | CC BY-SA 3.0 | 0 | 47 | 45 |
 | gundam-wiki | [High Grade Reconguista in G](https://gundam.fandom.com/wiki/High_Grade_Reconguista_in_G) | 674149 | CC BY-SA 3.0 | 2 | 27 | 27 |
@@ -86,7 +86,7 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | gundam-wiki | [High Grade Build Custom](https://gundam.fandom.com/wiki/High_Grade_Build_Custom) | 665167 | CC BY-SA 3.0 | 7 | 55 | 21 |
 | gundam-wiki | [High Grade Build Divers](https://gundam.fandom.com/wiki/High_Grade_Build_Divers) | 665162 | CC BY-SA 3.0 | 7 | 48 | 45 |
 | gundam-wiki | [High Grade Build Divers Re:RISE](https://gundam.fandom.com/wiki/High_Grade_Build_Divers_Re%3ARISE) | 665926 | CC BY-SA 3.0 | 5 | 54 | 48 |
-| gundam-wiki | [High Grade Gundam Build Metaverse](https://gundam.fandom.com/wiki/High_Grade_Gundam_Build_Metaverse) | 685056 | CC BY-SA 3.0 | 3 | 15 | 13 |
+| gundam-wiki | [High Grade Gundam Build Metaverse](https://gundam.fandom.com/wiki/High_Grade_Gundam_Build_Metaverse) | 709000 | CC BY-SA 3.0 | 3 | 16 | 14 |
 | gundam-wiki | [High Grade Gundam Breaker Battlogue](https://gundam.fandom.com/wiki/High_Grade_Gundam_Breaker_Battlogue) | 690806 | CC BY-SA 3.0 | 3 | 11 | 10 |
 | gundam-wiki | [High Grade Gunpla Builders](https://gundam.fandom.com/wiki/High_Grade_Gunpla_Builders) | 647850 | CC BY-SA 3.0 | 2 | 13 | 13 |
 | gundam-wiki | [1/100 High Grade Endless Waltz Model Series](https://gundam.fandom.com/wiki/1%2F100_High_Grade_Endless_Waltz_Model_Series) | 633338 | CC BY-SA 3.0 | 2 | 8 | 8 |
@@ -95,7 +95,7 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | gundam-wiki | [1/100 High Grade Gundam X Model Series](https://gundam.fandom.com/wiki/1%2F100_High_Grade_Gundam_X_Model_Series) | 633340 | CC BY-SA 3.0 | 1 | 9 | 8 |
 | gundam-wiki | [1/100 High Grade Victory Gundam Model Series](https://gundam.fandom.com/wiki/1%2F100_High_Grade_Victory_Gundam_Model_Series) | 703704 | CC BY-SA 3.0 | 3 | 7 | 7 |
 | gundam-wiki | [SD Gundam BB Senshi](https://gundam.fandom.com/wiki/SD_Gundam_BB_Senshi) | 684682 | CC BY-SA 3.0 | 55 | 482 | 187 |
-| gundam-wiki | [SD Gundam Cross Silhouette](https://gundam.fandom.com/wiki/SD_Gundam_Cross_Silhouette) | 665089 | CC BY-SA 3.0 | 10 | 47 | 37 |
+| gundam-wiki | [SD Gundam Cross Silhouette](https://gundam.fandom.com/wiki/SD_Gundam_Cross_Silhouette) | 665089 | CC BY-SA 3.0 | 10 | 47 | 36 |
 | gundam-wiki | [SD Gundam EX-Standard](https://gundam.fandom.com/wiki/SD_Gundam_EX-Standard) | 665599 | CC BY-SA 3.0 | 3 | 32 | 31 |
 | gundam-wiki | [SD Gundam G Generation Model Series](https://gundam.fandom.com/wiki/SD_Gundam_G_Generation_Model_Series) | 687766 | CC BY-SA 3.0 | 4 | 66 | 63 |
 | gundam-wiki | [Mobile Suit Gundam Model Series](https://gundam.fandom.com/wiki/Mobile_Suit_Gundam_Model_Series) | 687765 | CC BY-SA 3.0 | 3 | 58 | 57 |
@@ -118,20 +118,20 @@ Generated 2026-11-23T18:29:46.561Z by `npm run ingest`. Do not edit by hand.
 | gundam-wiki | [1/100 Gundam 00 Model Series](https://gundam.fandom.com/wiki/1%2F100_Gundam_00_Model_Series) | 629590 | CC BY-SA 3.0 | 5 | 23 | 23 |
 | gundam-wiki | [1/100 IRON-BLOODED ORPHANS](https://gundam.fandom.com/wiki/1%2F100_IRON-BLOODED_ORPHANS) | 691779 | CC BY-SA 3.0 | 4 | 24 | 24 |
 | gundam-wiki | [1/60 Gundam Model Series](https://gundam.fandom.com/wiki/1%2F60_Gundam_Model_Series) | 665382 | CC BY-SA 3.0 | 13 | 32 | 27 |
-| ja-wikipedia | [マスターグレード](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89) | 111770698 | CC BY-SA 4.0 | 11 | 275 | 0 |
+| ja-wikipedia | [マスターグレード](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89) | 111906057 | CC BY-SA 4.0 | 11 | 275 | 0 |
 | ja-wikipedia | [リアルグレード](https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89) | 111448114 | CC BY-SA 4.0 | 10 | 202 | 0 |
 | ja-wikipedia | [パーフェクトグレード](https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89) | 110780932 | CC BY-SA 4.0 | 1 | 22 | 0 |
-| gunpla-wiki | [Gunpla Wiki](https://gunpla.fandom.com) kit pages | per page | CC BY-SA | — | 1186 kit pages (941 with JAN) | 612 merged into list rows · 292 standalone · 22 ambiguous + 13 contested kept separate |
+| gunpla-wiki | [Gunpla Wiki](https://gunpla.fandom.com) kit pages | per page | CC BY-SA | — | 1189 kit pages (942 with JAN) | 613 merged into list rows · 293 standalone · 22 ambiguous + 13 contested kept separate |
 | gundam-wiki | {{merch}} entries on the list pages above | per page | CC BY-SA 3.0 | — | 51 kit rows (46 with JAN) | 3 joined to table rows · 46 standalone · 0 ambiguous · 2 no suit |
-| gunpla-fyi | [gunpla.fyi](https://gunpla.fyi) product index | — | factual data | — | 1901 Gundam products | 738 matched |
+| gunpla-fyi | [gunpla.fyi](https://gunpla.fyi) product index | — | factual data | — | 1906 Gundam products | 740 matched |
 
-## JAN by source (781 releases)
+## JAN by source (782 releases)
 
 A release carries a JAN only when every source record that speaks about it states the same code and no other record uses that code for another kit.
 
 | Stated by | Releases |
 |---|---|
-| Gunpla Wiki kit page only | 737 |
+| Gunpla Wiki kit page only | 738 |
 | both, agreeing | 29 |
 | Gundam Wiki {{merch}} entry only | 15 |
 
@@ -139,7 +139,7 @@ Key-table records by source and status:
 
 | Source | attached | standalone | ambiguous | no-suit | no-date | disputed |
 |---|---|---|---|---|---|---|
-| gunpla-wiki | 566 | 200 | 0 | 84 | 68 | 23 |
+| gunpla-wiki | 566 | 201 | 0 | 84 | 68 | 23 |
 | gundam-wiki | 2 | 42 | 0 | 0 | 0 | 2 |
 
 ## Kit-page merges settled by stronger evidence (10)
@@ -199,16 +199,15 @@ Each suit sits at the station of the series most of its kits come from (`data/se
 
 | Method | Suits |
 |---|---|
-| series | 942 |
+| series | 943 |
 | debut year | 76 |
 | parent (variant) | 0 |
-| undated (no evidence) | 11 |
+| undated (no evidence) | 10 |
 
 Undated suits (shown on their timeline's first station with an *undated* marker):
 
 - RX-78GP02A Gundam GP02A (Type-MLRS) → UC 0079
 - RB-79 Ball (Thunderbolt Ver.) → UC 0079
-- GGF-001 Phoenix Gundam → SD
 - Tornado Gundam → UC 0079
 - Magella Attack → UC 0079
 - EMS-05 Agg → UC 0079
@@ -297,18 +296,19 @@ Placed by debut year only (no mapped series among their kits):
 - MSN-03-2 Psycho Doga → UC 0093 (debut 0093)
 - ARK-10 Gundam Helix → AC 195 (debut 135)
 
-## Suit pages without a timeline (6)
+## Suit pages without a timeline (7)
 
 Infobox `era` not recognised. Extend `ERA_TIMELINE` in discover.ts if these matter.
 
 - Extreme Gundam: no timeline (era: Not Applicable/Specified; series: Mobile Suit Gundam: Extreme Vs.)
 - GN-0000DVR/A Gundam 00 Diver Ace: no timeline (era: Not Applicable/Specified; series: —)
 - Machine Rider: no timeline (era: Not Applicable/Specified; series: —)
+- GGF-001 Phoenix Gundam: no timeline (era: Generation; series: SD Gundam G Generation)
 - Extreme Gundam Type Leos: no timeline (era: Not Applicable/Specified; series: Mobile Suit Gundam Extreme VS)
 - EES-001 Gundam Zirius: no timeline (era: Constant Calendar; series: Mobile Suit Gundam Eight)
 - XARX-0 Gundam ZERO: no timeline (era: After Apocalypse; series: Mobile Suit Gundam RG XARX-ZERO)
 
-## Kit rows not resolved to a suit (459)
+## Kit rows not resolved to a suit (460)
 
 Usually non-Gundam mecha, vehicles, or rows without a suit link. First 80:
 
@@ -488,7 +488,7 @@ First 60.
 - HG Gespenst Mk-II (model of: —)
 - HG Cybuster (model of: —)
 
-## gunpla.fyi products not matched (1163)
+## gunpla.fyi products not matched (1166)
 
 First 80. Kits on pages not yet ingested, or names too different to match safely.
 
