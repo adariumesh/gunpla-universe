@@ -1,8 +1,8 @@
 # Ingest report
 
-Generated 2026-11-30T19:31:44.310Z by `npm run ingest`. Do not edit by hand.
+Generated 2026-12-07T19:57:09.144Z by `npm run ingest`. Do not edit by hand.
 
-**1029 suits · 3421 releases** (2027 standard) · 767 with JAN · 740 with Bandai item code · 902 with materials
+**1029 suits · 3421 releases** (2027 standard) · 767 with JAN · 739 with Bandai item code · 902 with materials
 
 ## Coverage by station
 
@@ -52,7 +52,7 @@ Generated 2026-11-30T19:31:44.310Z by `npm run ingest`. Do not edit by hand.
 
 | Source | Page | Revision | License | Tables | Kit rows | Resolved to a suit |
 |---|---|---|---|---|---|---|
-| gundam-wiki | [Master Grade](https://gundam.fandom.com/wiki/Master_Grade) | 709126 | CC BY-SA 3.0 | 84 | 776 | 747 |
+| gundam-wiki | [Master Grade](https://gundam.fandom.com/wiki/Master_Grade) | 710079 | CC BY-SA 3.0 | 84 | 776 | 747 |
 | gundam-wiki | [Real Grade](https://gundam.fandom.com/wiki/Real_Grade) | 706793 | CC BY-SA 3.0 | 36 | 212 | 198 |
 | gundam-wiki | [Perfect Grade](https://gundam.fandom.com/wiki/Perfect_Grade) | 704347 | CC BY-SA 3.0 | 9 | 73 | 72 |
 | gundam-wiki | [Entry Grade](https://gundam.fandom.com/wiki/Entry_Grade) | 701677 | CC BY-SA 3.0 | 10 | 51 | 50 |
@@ -85,7 +85,7 @@ Generated 2026-11-30T19:31:44.310Z by `npm run ingest`. Do not edit by hand.
 | gundam-wiki | [High Grade Build Fighters](https://gundam.fandom.com/wiki/High_Grade_Build_Fighters) | 698939 | CC BY-SA 3.0 | 16 | 143 | 132 |
 | gundam-wiki | [High Grade Build Custom](https://gundam.fandom.com/wiki/High_Grade_Build_Custom) | 665167 | CC BY-SA 3.0 | 7 | 55 | 21 |
 | gundam-wiki | [High Grade Build Divers](https://gundam.fandom.com/wiki/High_Grade_Build_Divers) | 665162 | CC BY-SA 3.0 | 7 | 48 | 45 |
-| gundam-wiki | [High Grade Build Divers Re:RISE](https://gundam.fandom.com/wiki/High_Grade_Build_Divers_Re%3ARISE) | 665926 | CC BY-SA 3.0 | 5 | 54 | 48 |
+| gundam-wiki | [High Grade Build Divers Re:RISE](https://gundam.fandom.com/wiki/High_Grade_Build_Divers_Re%3ARISE) | 709599 | CC BY-SA 3.0 | 5 | 54 | 48 |
 | gundam-wiki | [High Grade Gundam Build Metaverse](https://gundam.fandom.com/wiki/High_Grade_Gundam_Build_Metaverse) | 709000 | CC BY-SA 3.0 | 3 | 16 | 14 |
 | gundam-wiki | [High Grade Gundam Breaker Battlogue](https://gundam.fandom.com/wiki/High_Grade_Gundam_Breaker_Battlogue) | 690806 | CC BY-SA 3.0 | 3 | 11 | 10 |
 | gundam-wiki | [High Grade Gunpla Builders](https://gundam.fandom.com/wiki/High_Grade_Gunpla_Builders) | 647850 | CC BY-SA 3.0 | 2 | 13 | 13 |
@@ -123,7 +123,7 @@ Generated 2026-11-30T19:31:44.310Z by `npm run ingest`. Do not edit by hand.
 | ja-wikipedia | [パーフェクトグレード](https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89) | 110780932 | CC BY-SA 4.0 | 1 | 22 | 0 |
 | gunpla-wiki | [Gunpla Wiki](https://gunpla.fandom.com) kit pages | per page | CC BY-SA | — | 1189 kit pages (942 with JAN) | 613 merged into list rows · 293 standalone · 22 ambiguous + 13 contested kept separate |
 | gundam-wiki | {{merch}} entries on the list pages above | per page | CC BY-SA 3.0 | — | 51 kit rows (46 with JAN) | 3 joined to table rows · 46 standalone · 0 ambiguous · 2 no suit |
-| gunpla-fyi | [gunpla.fyi](https://gunpla.fyi) product index | — | factual data | — | 1906 Gundam products | 740 matched |
+| gunpla-fyi | [gunpla.fyi](https://gunpla.fyi) product index | — | factual data | — | 1907 Gundam products | 739 matched |
 
 ## JAN by source (782 releases)
 
@@ -488,7 +488,7 @@ First 60.
 - HG Gespenst Mk-II (model of: —)
 - HG Cybuster (model of: —)
 
-## gunpla.fyi products not matched (1166)
+## gunpla.fyi products not matched (1168)
 
 First 80. Kits on pages not yet ingested, or names too different to match safely.
 
@@ -508,6 +508,7 @@ First 80. Kits on pages not yet ingested, or names too different to match safely
 - HG · HGBD 1/144 IMPLUSE GUNDAM ARC (2018-09-29, item 2435138)
 - HG · HGBD 1/144 IMPLUSE GUNDAM LANCIER (2018-09-29, item 2440220)
 - HG · HGBD 1/144 GBN-BASE GUNDAM (2019-01-19, item 2442244)
+- HG · HGBD:R 1/144 TERTIUM ARMS (2020-09-26, item 2511444)
 - SDBD · SDBD RX-ZEROMARU SINKIKESSHO (2019-01-26, item 2457331)
 - HG · HGBD 1/144 GUNDAM ZERACHIEL (2019-02-09, item 2457562)
 - HGUC · HGUC 1/144 UNICORN GUNDAM 03 PHENEX (UNICORN MODE) (NARRATIVE Ver.)[GOLD COATING] (2019-08-03, item 2487644)
@@ -571,7 +572,6 @@ First 80. Kits on pages not yet ingested, or names too different to match safely
 - HG · 1/144 HG FREEDOM GUNDAM (2003-06, item 1119249)
 - HG · HG 1/144 MOBILE GINN (MIGUEL'S GINN) (2004-05, item 1125302)
 - HG · HG 1/144 GINN TYPE HIGH-MANEUVER (2004-06, item 1125655)
-- HG · HG 1/144 MIGHTY STRIKE FREEDOM GUNDAM (2024-05-25, item 2679242)
 
 ## Not covered by open sources
 
